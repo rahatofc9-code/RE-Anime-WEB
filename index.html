@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RE AnimeHub</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0b0b12;
+            color: white;
+        }
+
+        header {
+            background: #151522;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #ff3c78;
+            font-size: 30px;
+        }
+
+        header p {
+            color: #aaa;
+            margin-top: 8px;
+        }
+
+        nav {
+            background: #1d1d2b;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: #ff3c78;
+        }
+
+        .hero {
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 35px;
+        }
+
+        .hero span {
+            color: #ff3c78;
+        }
+
+        .hero p {
+            color: #bbb;
+            margin: 20px auto;
+            max-width: 500px;
+            line-height: 1.6;
+        }
+
+        .hero button {
+            background: #ff3c78;
+            color: white;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .section {
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .section h2 {
+            margin-bottom: 25px;
+        }
+
+        .anime-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .anime-card {
+            background: #181824;
+            padding: 25px 15px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .anime-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .anime-card h3 {
+            color: #ff3c78;
+            margin-bottom: 10px;
+        }
+
+        .anime-card p {
+            color: #aaa;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 25px;
+            background: #151522;
+            text-align: center;
+            color: #888;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>RE AnimeHub 🔥</h1>
+        <p>Your Ultimate Anime World</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#">Anime</a>
+        <a href="#">Streaming</a>
+        <a href="#">Download</a>
+        <a href="#">Fan Zone</a>
+    </nav>
+
+    <section class="hero">
+
+        <h2>
+            Welcome to <span>RE AnimeHub</span>
+        </h2>
+
+        <p>
+            Discover anime, explore information,
+            join the fan community and enjoy your anime world.
+        </p>
+
+<button onclick="window.location.href='anime.html'">
+    Explore Anime
+</button>
+
+    </section>
+
+    <section class="section">
+
+        <h2>🔥 Popular Anime</h2>
+
+        <div class="anime-grid">
+
+            <div class="anime-card">
+                <h3>Naruto</h3>
+                <p>Action • Adventure</p>
+            </div>
+
+            <div class="anime-card">
+                <h3>One Piece</h3>
+                <p>Adventure • Fantasy</p>
+            </div>
+
+            <div class="anime-card">
+                <h3>Jujutsu Kaisen</h3>
+                <p>Action • Supernatural</p>
+            </div>
+
+            <div class="anime-card">
+                <h3>Attack on Titan</h3>
+                <p>Action • Drama</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 RE AnimeHub | Your Ultimate Anime World
+    </footer>
+
+</body>
+</html>
