@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Naruto | RE AnimeHub</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b0b12;
+            color: white;
+        }
+
+        header {
+            text-align: center;
+            padding: 25px;
+            background: #151522;
+        }
+
+        header h1 {
+            color: #ff2f68;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #aaa;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 15px;
+            background: #1b1b2b;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #ff2f68;
+        }
+
+        .details-container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 50px auto;
+            display: flex;
+            gap: 40px;
+            background: #171722;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        .anime-poster {
+            width: 300px;
+            height: 400px;
+            background: #242438;
+            overflow: hidden;
+            border-radius: 10px;
+            flex-shrink: 0;
+        }
+
+        .anime-poster img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .anime-details {
+            padding: 10px;
+        }
+
+        .anime-details h2 {
+            color: #ff2f68;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .anime-details p {
+            color: #bbb;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .info {
+            margin: 10px 0;
+        }
+
+        .info strong {
+            color: #ff2f68;
+        }
+
+        .watch-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 22px;
+            background: #ff2f68;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .watch-btn:hover {
+            background: #e52f68;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 15px;
+            margin-left: 10px;
+            padding: 12px 22px;
+            background: #29293b;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        footer {
+            margin-top: 50px;
+            padding: 25px;
+            background: #151522;
+            text-align: center;
+            color: #888;
+        }
+
+        @media (max-width: 700px) {
+            .details-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .anime-poster {
+                width: 250px;
+                height: 350px;
+            }
+
+            .anime-details {
+                text-align: center;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>RE AnimeHub 🔥</h1>
+        <p>Your Ultimate Anime World</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="anime.html">Anime</a>
+        <a href="#">Streaming</a>
+        <a href="#">Download</a>
+        <a href="#">Fan Zone</a>
+    </nav>
+
+    <section class="details-container">
+
+        <div class="anime-poster">
+            <img src="images/naruto.jpg" alt="Naruto">
+        </div>
+
+        <div class="anime-details">
+
+            <h2>Naruto</h2>
+
+            <p>
+                Naruto is a popular Japanese anime series about Naruto Uzumaki,
+                a young ninja who dreams of becoming the strongest ninja and
+                the leader of his village.
+            </p>
+
+            <div class="info">
+                <strong>Genre:</strong> Action • Adventure • Fantasy
+            </div>
+
+            <div class="info">
+                <strong>Status:</strong> Completed
+            </div>
+
+            <div class="info">
+                <strong>Episodes:</strong> 220
+            </div>
+
+            <div class="info">
+                <strong>Language:</strong> Japanese • English • Hindi
+            </div>
+
+            <a href="#" class="watch-btn">
+                Watch Now
+            </a>
+
+            <a href="anime.html" class="back-btn">
+                Back to Anime
+            </a>
+
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 RE AnimeHub | Your Ultimate Anime World
+    </footer>
+
+</body>
+</html>
